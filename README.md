@@ -3,7 +3,7 @@ Public anchor for Arbor Product Solutions and my private product and client work
 
 # Arbor Product Solutions
 
-I’m Evan Michner — a fractional product leader and founder building and advising early-stage SaaS companies.
+I’m Evan Michner — a product builder and leader.
 
 **Website:** https://www.arborproductsolutions.com  
 **Writing:** https://www.wordsonproduct.com  

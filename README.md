@@ -1,23 +1,14 @@
-# about-arbor
-Public anchor for Arbor Product Solutions and my private product and client work.
+# Evan Michner
 
-# Arbor Product Solutions
+Currently at [Dotwork](https://dotwork.com) — [come say hi](https://www.linkedin.com/in/emichner/). I work with the leaders who turn strategy into execution.
 
-I’m Evan Michner — a product builder and leader.
+I start with customers. For 20 years, that's meant building SaaS products and the teams behind them at FullStory, Atlassian, H-E-B, and NetSpend, from startups and scale-ups to IPOs and acquisitions.
 
-**Website:** https://www.arborproductsolutions.com  
+Through my product practice, [Arbor](https://www.arborproductsolutions.com), I've worked inside several AI-native SaaS companies to redefine how teams work together, and to rewrite the product role.
+
 **Writing:** https://www.wordsonproduct.com  
 **LinkedIn:** https://www.linkedin.com/in/emichner/
 
-This repository exists to anchor my public GitHub profile.
+**Free skills for product engineers:** https://github.com/emichy/product-judgment
 
-Most of my real work lives in **private repositories**, including:
-
-## Lisnloop
-**AI-powered customer discovery for product engineers**  
-https://lisnloop.com  
-
-A modern product-listening platform that helps engineering teams run better customer interviews, extract insights, and make sharper product decisions.
-
-## Client Work
-I also lead product work across multiple private codebases for venture-backed SaaS companies.
+Started as Lisnloop. Now a set of skills that work with any agent.
